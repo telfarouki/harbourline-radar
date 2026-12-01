@@ -1,0 +1,303 @@
+[
+  {
+    "competitor": "apm-terminals",
+    "country": "CN",
+    "category": "port_operations",
+    "event_date": "2026-11-27",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "APM Terminals to take 40% stake in Guangzhou Nansha International General Terminal JV",
+    "summary": "On 27 November 2026 Guangzhou Port Group and A.P. Moller-Maersk signed a joint-venture agreement under which APM Terminals will acquire 40% of Guangzhou Nansha International General Terminal Co. via a share transfer, with Guangzhou Port keeping 60% and leading construction and operations; the deal is subject to regulatory approval. The terminal, under construction since December 2023 with first-stage operations due mid-2027, is designed for about 15.5m tonnes of general cargo and 500,000 TEU a year across four deep-water berths (two 100,000 t-class, two 150,000 t-class) plus 14 barge berths. Financial terms were not disclosed. It deepens APMT's 20-year Nansha relationship (it already holds 20% of the Guangzhou South China Oceangate Container Terminal) and extends Maersk's integrated port-plus-shipping footprint in the Greater Bay Area, where DP World has no terminal presence.",
+    "location": "Nansha, Guangzhou",
+    "value_usd_m": null,
+    "capacity": "500,000 TEU/yr + 15.5m tonnes general cargo/yr",
+    "partners": [
+      "Guangzhou Port Group",
+      "A.P. Moller-Maersk"
+    ],
+    "source_name": "APM Terminals press release",
+    "source_url": "https://www.apmterminals.com/en/news/news-releases/2026/261127-APMTerminals-joint-venture-Nansha-International-General-Terminal",
+    "source_date": "2026-11-27",
+    "confidence": "high"
+  },
+  {
+    "competitor": "hutchison-ports",
+    "country": "OM",
+    "category": "port_operations",
+    "event_date": "2026-11-24",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "Hutchison Ports Sohar commits further US$235m to Terminal C automation and expansion",
+    "summary": "Hutchison Ports Sohar (Oman International Container Terminal) announced a further US$235m investment in its Terminal C container facility at Sohar Port, on top of more than US$400m invested since the 2005 concession. The package covers automated electric rubber-tyred gantry cranes and autonomous trucks, due to arrive in 2027, plus digital systems and improved sea, road and future rail connectivity, supporting a net-zero own-operations target by 2030. The terminal passed 1m TEU for 2026 by early November, roughly 40% up on the same period of 2025, with cumulative throughput since 2006 expected to top 10m TEU this year. Sohar competes directly with DP World's Jebel Ali and Sohar's own regional transhipment ambitions in the Gulf of Oman.",
+    "location": "Sohar",
+    "value_usd_m": 235,
+    "capacity": null,
+    "partners": [
+      "Sohar Port and Freezone"
+    ],
+    "source_name": "Oman Observer",
+    "source_url": "https://www.omanobserver.om/article/1200180/business/economy/hutchison-ports-sohar-to-invest-235-million-in-expansion",
+    "source_date": "2026-11-24",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "hutchison-ports",
+    "country": "TH",
+    "category": "port_operations",
+    "event_date": "2026-11-26",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Hutchison Ports Thailand marks full completion of 3.5m TEU Terminal D at Laem Chabang",
+    "summary": "Hutchison Ports Thailand held a completion ceremony on 26 November 2026 for Terminal D at Laem Chabang, attended by Deputy PM and Transport Minister Phipat Ratchakitprakarn, marking the end of a build that began in 2016 and was delivered in three sections (D1-D3) with final equipment handover in March 2026. The terminal spans about 770,000 sq m with a 1,700 m quay, 16 m depth, berths for three super-post-Panamax ships at once, 17 remote-controlled STS cranes and 48 remote-controlled RTGs from ZPMC, automated gates and autonomous electric trucks with battery swapping. It adds 3.5m TEU of annual capacity at Thailand's largest container gateway and is reported to be running at full capacity; HPT also passed 55m TEU of cumulative throughput in 2026. Project cost was not disclosed.",
+    "location": "Laem Chabang",
+    "value_usd_m": null,
+    "capacity": "3.5m TEU/yr",
+    "partners": [
+      "ZPMC",
+      "Port Authority of Thailand"
+    ],
+    "source_name": "WorldCargo News",
+    "source_url": "https://www.worldcargonews.com/news/2026/11/hutchison-ports-marks-completion-of-laem-chabang-terminal-d/",
+    "source_date": "2026-11-26",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "psa",
+    "country": "VN",
+    "category": "port_operations",
+    "event_date": "2026-11-23",
+    "date_precision": "day",
+    "event_type": "greenfield",
+    "title": "PSA Vietnam and LHF break ground on 4.7m TEU Haiphong Xuan Cau PSA container terminal at Lach Huyen",
+    "summary": "PSA Vietnam and Lach Huyen International Logistics & Industrial Park (LHF) broke ground on 23 November 2026 for the Haiphong Xuan Cau PSA International Container Terminal (HXPICT) at Lach Huyen, Hai Phong, with the joint release issued on 25 November. The deep-water terminal is planned for 4.7m TEU a year, with the first two berths due to enter operation in 2028; PSA brings port management and its global network while LHF contributes the adjacent industrial park and hinterland assets. Investment value was not disclosed. It follows the July 2026 cooperation agreement and puts PSA head-to-head with APM Terminals (49% of Hateco Hai Phong) and other operators in Vietnam's fastest-growing northern gateway, a market where DP World has no terminal.",
+    "location": "Lach Huyen, Hai Phong",
+    "value_usd_m": null,
+    "capacity": "4.7m TEU/yr",
+    "partners": [
+      "Lach Huyen International Logistics & Industrial Park (LHF)"
+    ],
+    "source_name": "PSA International news release",
+    "source_url": "https://www.globalpsa.com/wp-content/uploads/2026/11/nr261125.pdf",
+    "source_date": "2026-11-25",
+    "confidence": "high"
+  },
+  {
+    "competitor": "psa",
+    "country": "SG",
+    "category": "port_operations",
+    "event_date": "2026-12-01",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "PSA Singapore and MOL commence operations at MOL ACE-PSA Ro-Ro terminal joint venture in Singapore",
+    "summary": "MOL ACE-PSA Terminal Pte Ltd (MAPT), the roll-on/roll-off joint venture between PSA Singapore and Mitsui O.S.K. Lines announced in January 2026, started operations on 1 December 2026. The terminal gives MOL dedicated long-term capacity for its regional vehicle transhipment network under its Indian Ocean Rim Strategy, and reinforces Singapore's role as an automotive transhipment hub; the partners will also work together on operational optimisation, digital innovation and sustainability as part of PSA's Node to Network strategy. Capacity, ownership split and investment were not disclosed. It is a carrier-anchored Ro-Ro hub model similar to the car-terminal plays DP World has pursued in Jebel Ali and Sokhna.",
+    "location": "Singapore",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Mitsui O.S.K. Lines (MOL)"
+    ],
+    "source_name": "PSA Singapore press release",
+    "source_url": "https://www.singaporepsa.com/2026/12/01/psa-singapore-and-mitsui-o-s-k-lines-commence-operations-at-joint-venture-ro-ro-terminal-in-singapore/",
+    "source_date": "2026-12-01",
+    "confidence": "high"
+  },
+  {
+    "competitor": "china-merchants-ports",
+    "country": "BR",
+    "category": "port_operations",
+    "event_date": "2026-12-01",
+    "date_precision": "day",
+    "event_type": "exit_or_loss",
+    "title": "China Merchants Port terminates US$504m deal for 70% of Vast crude terminal at Porto do Açu",
+    "summary": "China Merchants Port Holdings announced on 1 December 2026 that its Amended and Restated Share Purchase Agreement to acquire 70% of Vast Infraestrutura, operator of the only private VLCC-capable crude oil terminal in Brazil (Porto do Açu, Rio de Janeiro), has lapsed because conditions precedent were not fulfilled or waived by the long-stop date. The deal, signed with Prumo Logística in February 2025, carried US$448m payable at closing plus US$56m in milestone payments; no consideration had been paid and the board says there is no material adverse impact. The collapse removes CMPort's planned entry into Brazilian energy-terminal infrastructure (about 30% of Brazil's crude exports flow through Vast), leaving TCP Paranaguá as its main Brazilian asset.",
+    "location": "Porto do Açu, Rio de Janeiro",
+    "value_usd_m": 504,
+    "capacity": null,
+    "partners": [
+      "Prumo Logística",
+      "Vast Infraestrutura"
+    ],
+    "source_name": "TipRanks (HKEX announcement)",
+    "source_url": "https://www.tipranks.com/news/company-announcements/china-merchants-port-terminates-vast-acquisition-agreement",
+    "source_date": "2026-12-01",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "china-merchants-ports",
+    "country": "BR",
+    "category": "port_operations",
+    "event_date": "2026-11-24",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "Ningbo Zhoushan Port buys 10.73% indirect stake in CMPort-controlled TCP Paranaguá for US$156.6m",
+    "summary": "Ningbo Zhoushan Port, via Zhejiang Seaport (Singapore), signed two share purchase agreements (disclosed to the Shanghai Stock Exchange on 24 November 2026) to acquire 8.91% of Xinda Resources from the China-LatAm Cooperation Fund vehicle ZLCFH (US$130m) and 1.82% from CPD Port Investment (US$26.55m), giving it an indirect 10.73% interest in TCP, the 2.5m TEU/yr Paranaguá Container Terminal in southern Brazil. China Merchants Port Holdings waived its right of first refusal and retains its 77.45% controlling stake in Xinda; closing targets 31 December 2026 subject to Chinese and Brazilian approvals. The deal brings a second Chinese state port group into CMPort's flagship Latin American terminal and aims to deepen Asia-South America reefer, vehicle and e-commerce flows.",
+    "location": "Paranaguá",
+    "value_usd_m": 156.55,
+    "capacity": "2.5m TEU/yr (1.66m TEU handled in 2025)",
+    "partners": [
+      "Ningbo Zhoushan Port",
+      "Zhejiang Seaport (Singapore)",
+      "ZLCFH-Cayman (China-LatAm Cooperation Fund)",
+      "CPD Port Investment"
+    ],
+    "source_name": "DataPortuaria",
+    "source_url": "https://dataportuaria.com/en/destacadas/ningbo-zhoushan-port-to-acquire-indirect-10-73-stake-in-paranagua-container-terminal-tcp-71c6fe",
+    "source_date": "2026-11-25",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "ictsi",
+    "country": "ZA",
+    "category": "port_operations",
+    "event_date": "2026-11-26",
+    "date_precision": "day",
+    "event_type": "regulatory",
+    "title": "South Africa's Competition Commission recommends approval of ICTSI's acquisition of TLG",
+    "summary": "On 26 November 2026 South Africa's Competition Commission recommended that the Competition Tribunal approve ICTSI's acquisition of 100% of TLG Acquisition Holdings, an integrated bulk/agri cargo-handling and inland logistics group operating in South Africa, Mozambique and Namibia (sellers: African Infrastructure Investment Managers 74%, Mokobela Shataki 26%; price undisclosed; ICTSI effective economic interest c.97.3%). The Commission found the deal unlikely to lessen competition but proposed conditions: a merger-related retrenchment moratorium for South African staff and a requirement that ICTSI implement a transaction giving historically disadvantaged South Africans a stake within a set period. The Tribunal has the final say. Clearance would deepen ICTSI's Southern African footprint beyond the Durban container concession into bulk and corridor logistics, where DP World (Maputo, Walvis Bay-area logistics) competes.",
+    "location": "South Africa / Mozambique / Namibia",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "TLG Acquisition Holdings",
+      "African Infrastructure Investment Managers",
+      "Mokobela Shataki",
+      "Competition Commission of South Africa"
+    ],
+    "source_name": "Billionaires.Africa",
+    "source_url": "https://www.billionaires.africa/2026/12/01/filipino-billionaire-enrique-razons-ictsi-gets-watchdog-backing-for-south-african-port-deal/",
+    "source_date": "2026-12-01",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "msc-til",
+    "country": "DE",
+    "category": "port_operations",
+    "event_date": "2026-11-27",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "HHLA delisted after MSC-City of Hamburg vehicle completes squeeze-out of minority shareholders",
+    "summary": "Hamburger Hafen und Logistik AG (HHLA) ended its stock-exchange listing after the squeeze-out of remaining minority shareholders was registered in the commercial register in the last week of November 2026. All minority class A shares passed to Port of Hamburg Beteiligungsgesellschaft SE, the joint vehicle through which the City of Hamburg (50.1%) and MSC Group (49.9%) now fully own HHLA; squeezed-out holders receive EUR 21.16 per share in cash, set on the three-month average price and reviewed by a court-appointed auditor. HHLA says operations and legal form are unchanged and it will focus on strengthening its Hamburg container terminals and expanding its European intermodal network. The step completes MSC's 2023-24 move into Germany's largest terminal operator and removes public-market constraints on the MSC/Hamburg strategic partnership, consolidating MSC's hold on North European gateway capacity.",
+    "location": "Hamburg",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "HHLA",
+      "Free and Hanseatic City of Hamburg",
+      "Port of Hamburg Beteiligungsgesellschaft SE"
+    ],
+    "source_name": "Cyprus Shipping News (republishing HHLA release); WorldCargo News",
+    "source_url": "https://cyprusshippingnews.com/2026/11/30/hhla-terminates-stock-exchange-listing-following-completion-of-squeeze-out/",
+    "source_date": "2026-11-30",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "eurogate",
+    "country": "IT",
+    "category": "port_operations",
+    "event_date": "2026-12-01",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "Contship Italia/LSCT starts first operational phase of EUR 350m Ravano terminal expansion at La Spezia",
+    "summary": "Contship Italia (Eurokai/Eurogate group) subsidiary La Spezia Container Terminal (LSCT) took handover of the Ravano terminal areas from the Eastern Ligurian Sea Port Authority and on 1 December 2026 began the first operational (test) phase ahead of construction and modernisation works, following the start of channel/third-basin dredging to 15 m in November. The programme is part of a EUR 350m (c.USD 385m) modernisation plan: four ship-to-shore cranes able to work 24,000 TEU vessels, 18 electric RTG/RMG yard cranes (contracts signed August 2026, delivery in 24-28 months), a new five-track rail yard, and a layout allowing three ULCVs to be worked simultaneously; LSCT targets raising its rail share from c.33% to 50%. Civil works go to a consortium of Icop, Vianini Lavori and Agnese Costruzioni. The expansion reinforces Eurogate/Contship's position in the Ligurian gateway market serving northern Italy and central Europe.",
+    "location": "La Spezia",
+    "value_usd_m": 385,
+    "capacity": "Berths for three ULCVs simultaneously; STS cranes rated for 24,000 TEU vessels",
+    "partners": [
+      "La Spezia Container Terminal (LSCT)",
+      "Autorita di Sistema Portuale del Mar Ligure Orientale",
+      "Icop",
+      "Vianini Lavori",
+      "Agnese Costruzioni"
+    ],
+    "source_name": "DataPortuaria; WorldCargo News",
+    "source_url": "https://dataportuaria.com/en/destacadas/contship-italia-launches-first-operational-phase-of-new-ravano-terminal-in-la-spezia-b74763",
+    "source_date": "2026-11-30",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "ictsi",
+    "country": "ZA",
+    "category": "port_operations",
+    "event_date": "2026-11-25",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "Transnet says ICTSI-run Durban Gateway Terminal backlog will persist into 2027; disputes ICTSI's 'inherited broken terminal' claim",
+    "summary": "Transnet COO Solly Letsoalo said on 25 November 2026 that congestion at ICTSI-operated Durban Gateway Terminal (DCT Pier 2) will not clear in December and should only ease around January 2027, with 10-11 vessels still backlogged daily and waits of up to 10 days; first-phase equipment upgrades (new STS cranes, RTG-ready infrastructure) are expected within 18 months and full recovery could take up to three years. Days earlier Transnet publicly rejected DGT's claim that it inherited a broken terminal, citing 2025 improvements in turnaround times and c.R1.5bn of Transnet-funded equipment, exposing friction between the 51/49 partners. Mitigation includes diverting vessels to Ngqura, extra berthing at Pier 1, prioritising essential cargo and more rail evacuation to Gauteng. The prolonged crisis at ICTSI's flagship African concession is weighing on South African exporters and on the credibility of SA's private-sector port reform, a market where DP World also competes for corridor cargo.",
+    "location": "Durban",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Transnet",
+      "Durban Gateway Terminal"
+    ],
+    "source_name": "African Insider; SA Trucker",
+    "source_url": "https://www.africaninsider.com/business/south-africas-port-troubles-deepen-as-durban-backlog-spills-into-2027/",
+    "source_date": "2026-11-25",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "ad-ports",
+    "country": "AE",
+    "category": "port_operations",
+    "event_date": "2026-11-30",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "ADQ/L'IMAD sets squeeze-out timetable to take AD Ports Group fully private and delist from ADX",
+    "summary": "On 30 November 2026 AD Ports Group published through ADX a letter from ADQ (wholly owned by L'IMAD Holding) fixing the timetable for the compulsory acquisition of the ~1.07% of shares (c.54.5m shares) it does not already own, after the 60-day legal challenge period expired on 25 November without a court order. ADQ's stake rose from 75.42% to 98.93% in the AED 6.25/share voluntary offer that closed 15 September; the remaining shares will be bought at the same AED 6.25 (c.AED 340m / ~US$93m), with the last trading day on 7 December, suspension from 8 December, transfer and settlement by 14 December, and delisting from ADX to follow. Taking AD Ports private under the Abu Dhabi sovereign umbrella removes public-market scrutiny and gives DP World's main regional rival a state-backed balance sheet for its Brazil, Egypt, Jordan and Central Asia expansion.",
+    "location": "Abu Dhabi",
+    "value_usd_m": 93,
+    "capacity": null,
+    "partners": [
+      "ADQ",
+      "L'IMAD Holding",
+      "Abu Dhabi Securities Exchange"
+    ],
+    "source_name": "Gulf News",
+    "source_url": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997",
+    "source_date": "2026-11-30",
+    "confidence": "high"
+  },
+  {
+    "competitor": "agl-bollore",
+    "country": "GN",
+    "category": "port_operations",
+    "event_date": "2026-11-26",
+    "date_precision": "day",
+    "event_type": "financing",
+    "title": "AGL's Conakry Terminal signs EUR 82.6m financing with AFG Bank and Ecobank for Quay 14 extension",
+    "summary": "On 26 November 2026 in Conakry, Conakry Terminal (AGL/MSC subsidiary operating the Port of Conakry container terminal) signed a EUR 82.6m (~US$96m) financing agreement with AFG Bank Guinea and Ecobank Guinea to fund construction of additional quays (Quay 14). The overall extension programme is valued at EUR 341m, of which EUR 85.2m has already been pre-financed from the terminal's own funds; works started ahead of completion of preliminary dredging, and studies have begun on a further 400m Quay 16 estimated at ~EUR 400m. The expansion is sized for Simandou 2040 iron-ore-driven volumes and follows throughput of 416,892 TEU in 2025 (target >500,000 TEU in 2026 and 1m TEU by 2030), consolidating AGL's grip on Guinea against DP World's regional West African positions.",
+    "location": "Conakry",
+    "value_usd_m": 96,
+    "capacity": null,
+    "partners": [
+      "AFG Bank Guinea",
+      "Ecobank Guinea",
+      "Port Autonome de Conakry"
+    ],
+    "source_name": "Mediaguinee",
+    "source_url": "https://mediaguinee.com/2026/11/conakry-terminal-accelere-ses-investissements-826-millions-deuros-mobilises-pour-lextension-des-quais/",
+    "source_date": "2026-11-27",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "agl-bollore",
+    "country": "CG",
+    "category": "port_operations",
+    "event_date": "2026-11-25",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "AGL's Congo Terminal invests EUR 5m in new hybrid Gottwald mobile harbour crane at Pointe-Noire",
+    "summary": "Congo Terminal (AGL subsidiary, exclusive container/ro-ro operator at the Port of Pointe-Noire under a PPP concession) announced on 25 November 2026 a ~EUR 5m (>XAF 3bn) investment in a Gottwald Generation 6 hybrid diesel-electric mobile harbour crane (125t under hook, 51m outreach), received on 17 November. The addition brings the fleet to 8 STS cranes, 7 MHCs and 33 RTGs at a terminal handling over 1m TEU/yr since 2021; a new Môle Est platform is due to start operations in H1 2027 and cumulative investment is expected to approach EUR 1bn. The move reinforces AGL's Central African transhipment hub, where it competes with DP World's Luanda and regional feeder ambitions.",
+    "location": "Pointe-Noire",
+    "value_usd_m": 5.8,
+    "capacity": null,
+    "partners": [
+      "Port Autonome de Pointe-Noire",
+      "Konecranes (Gottwald)"
+    ],
+    "source_name": "Financial Afrik",
+    "source_url": "https://www.financialafrik.com/2026/11/25/congo-terminal-investit-5-millions-deuros-pour-soutenir-la-croissance-des-activites-portuaires/",
+    "source_date": "2026-11-25",
+    "confidence": "medium"
+  }
+]
