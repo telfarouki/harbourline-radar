@@ -1,0 +1,183 @@
+[
+  {
+    "competitor": "apm-terminals",
+    "country": "NL",
+    "category": "port_operations",
+    "event_date": "2026-11-29",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "APM Terminals Maasvlakte II and Port of Rotterdam prepare next 1.4m TEU expansion phase",
+    "summary": "APM Terminals Maasvlakte II and the Port of Rotterdam Authority announced they are preparing a further expansion phase of the Maasvlakte II container terminal, adding 25 hectares, a 711 m quay extension along the Prinses Amaliahaven, a 428 m crane-rail extension and about 1.3 million m3 of dredging, for roughly 1.4 million TEU of extra annual capacity. The Port Authority will build the maritime infrastructure and APM Terminals will operate; the final investment decision goes to the Port Authority's Supervisory Board in December 2026 and shareholders in February 2027, with quay-wall tendering from January-March 2027 and construction scheduled October 2027 to January 2030. The first part of the current expansion recently entered operation, and Hapag-Lloyd holds 25% of the terminal. This consolidates Maersk/Gemini's Rotterdam hub capacity and keeps APM Terminals ahead of rival North-European hubs, including DP World's London Gateway and Antwerp Gateway.",
+    "location": "Rotterdam, Maasvlakte II",
+    "value_usd_m": null,
+    "capacity": "+1.4m TEU/yr, +711 m quay, +25 ha",
+    "partners": [
+      "Port of Rotterdam Authority"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/apm-terminals-maasvlakte-ii-and-port-of-rotterdam-take-next-expansion-step",
+    "source_date": "2026-11-29",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "psa",
+    "country": "PL",
+    "category": "port_operations",
+    "event_date": "2026-11-29",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "PSA's Baltic Hub Gdansk passes 3 million TEU year-to-date for the first time",
+    "summary": "Baltic Hub, PSA International's container terminal in Gdansk, surpassed 3 million TEU handled in the first 11 months of 2026 on 29 November, beating its previous full-year record of 2.77 million TEU set in 2025 with a month still to go. The T3 expansion completed in 2025 lifted annual capacity to 4.5 million TEU, and management says the priorities are now filling that capacity, raising rail's share and extending reach into Czechia, Slovakia, Hungary and Ukraine under PSA's Node to Network strategy. The milestone cements Baltic Hub as the dominant Baltic deep-sea gateway, a market where DP World has no terminal presence.",
+    "location": "Gdansk",
+    "value_usd_m": null,
+    "capacity": "3m+ TEU YTD; 4.5m TEU/yr capacity",
+    "partners": [
+      "Port of Gdansk Authority"
+    ],
+    "source_name": "AJOT",
+    "source_url": "https://www.ajot.com/news/baltic-hub-sets-new-record-exceeding-3-million-teus-in-11-months",
+    "source_date": "2026-12-01",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "cosco-shipping-ports",
+    "country": "PE",
+    "category": "port_operations",
+    "event_date": "2026-12-06",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "COSCO Shipping Ports files US$49m Chancay multipurpose terminal expansion with Peru's SENACE",
+    "summary": "Cosco Shipping Ports Chancay Perú submitted a Supporting Technical Report to Peru's environmental regulator SENACE for US$49.05m of modification and expansion works at the Chancay multipurpose terminal (TPMCH), about 80 km north of Lima. The plan drops a previously approved conveyor/silo system and instead adds two ship-to-shore cranes, five automated rail-mounted gantry cranes, four bulk hoppers, Berth 2 reinforcement and 18 automatic mooring systems, and widens the licensed uses of Berths 1-4 to general cargo, ro-ro, containers, cruise and fishing vessels plus new bulk categories (fertilisers, grains, chemicals). Works would take about five months once cleared. Chancay handled more than 500,000 TEU and 2.41m tonnes of bulk/general cargo in its first year, and the expansion deepens COSCO's hold on the Pacific South America gateway where DP World operates Callao's south terminal.",
+    "location": "Chancay",
+    "value_usd_m": 49,
+    "capacity": null,
+    "partners": [
+      "SENACE (Peru)"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/cosco-announces-further-expansion-plans-at-chancay-port",
+    "source_date": "2026-12-06",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "china-merchants-ports",
+    "country": "LK",
+    "category": "port_operations",
+    "event_date": "2026-12-01",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "CMPort's Hambantota port passes five million vehicles, plans dedicated RoRo berth and yard",
+    "summary": "Hambantota International Port Group (85% China Merchants Port, 15% Sri Lanka) marked the arrival of its five-millionth vehicle since 2017 and said it is planning a dedicated RoRo berth and a new vehicle yard to lift capacity, after commissioning a six-hectare RoRo yard in March 2026 as stage I of Phase II. Throughput reached 726,153 vehicles in 2025 (+25%) and a record 104,620 vehicles in July 2026, with new feeder links from Cascadia Maritime Logistics and UGR Lines and reported talks with Al-Futtaim Logistics. The port is positioning itself as the Indian Ocean vehicle transshipment hub between Asia, the Middle East and Africa, competing with Jebel Ali and other Gulf RoRo hubs.",
+    "location": "Hambantota",
+    "value_usd_m": null,
+    "capacity": "5m vehicles cumulative since 2017; 726,153 vehicles in 2025",
+    "partners": [
+      "Hambantota International Port Group",
+      "Sri Lanka Ports Authority"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/sri-lanka-s-hambantota-port-pursues-roro-market-growth-as-transshipment-hub",
+    "source_date": "2026-12-01",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "cma-cgm",
+    "country": "FR",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-04",
+    "date_precision": "day",
+    "event_type": "service_launch",
+    "title": "CMA CGM launches Montoir-Le Havre rail shuttle alongside its Atlantic Feeder service",
+    "summary": "CMA CGM launched a rail shuttle linking Montoir (Nantes-Saint-Nazaire) with its Terminal de France at Le Havre, operating two departures per week in each direction with a one-day transit. The shuttle runs alongside the group's Atlantic Feeder service and gives shippers in north-western France direct access to six deep-sea services calling at Le Havre TDF. It is a further step in CMA CGM's integration of terminals, feeder and inland intermodal capacity in its home market, where DP World has no comparable hinterland network.",
+    "location": "Le Havre / Montoir",
+    "value_usd_m": null,
+    "capacity": "2 round trips per week",
+    "partners": [],
+    "source_name": "Container News",
+    "source_url": "https://container-news.com/cma-cgm-launches-new-rail-service-connecting-montoir-and-le-havre/",
+    "source_date": "2026-12-04",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "msc-til",
+    "country": "AU",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "greenfield",
+    "title": "MSC's MEDLOG starts construction of Wumbulgal intermodal terminal in NSW Riverina",
+    "summary": "MEDLOG, MSC Group's logistics arm, announced that construction is under way on a new regional intermodal terminal at Wumbulgal, between Griffith and Leeton in the Riverina region of New South Wales, with development approvals and site establishment complete. The facility will have two 750 m rail sidings and offer container handling, road-to-rail transfer, storage and import/export processing, consolidating agricultural, industrial and containerised freight onto the rail corridor (Griffith-Leeton-Marrar-Bomen-Ettamogah) to the Port of Melbourne; MSC Australia will vacate its Griffith town-centre rail terminal once Wumbulgal opens. Operations start after testing, regulatory approvals and customer onboarding; no investment figure was disclosed. The move extends MSC's vertically integrated inland network in Australia, a market where DP World operates stevedoring at Melbourne, Sydney, Brisbane and Fremantle.",
+    "location": "Wumbulgal, Riverina, New South Wales",
+    "value_usd_m": null,
+    "capacity": "Two 750 m rail sidings",
+    "partners": [
+      "MSC Australia"
+    ],
+    "source_name": "MEDLOG",
+    "source_url": "https://www.medlog.com/en/news/2026/november/medlog-developing-new-intermodal-terminal-in-australia",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "ictsi",
+    "country": "ZA",
+    "category": "port_operations",
+    "event_date": "2026-12-06",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "ICTSI's Durban Gateway Terminal unaffected as Transnet declares force majeure after cyberattack on five container terminals",
+    "summary": "Transnet Port Terminals detected malware in its Navis terminal operating system on 4 December, isolated the system and on 6 December declared force majeure across its five state-run container terminals, including Durban Pier 1, which restarted in phases from 7 December. Durban Gateway Terminal (DGT), the 51/49 Transnet-ICTSI joint venture running Durban Pier 2 (South Africa's largest container terminal, together with Pier 1 handling roughly 65% of national container volumes), was not affected because it runs on its own independent systems. The episode showcased the resilience of the privately operated terminal even as DGT continues to work through its own congestion backlog, which Transnet has said will persist into January 2027; it is relevant to DP World's regional ambitions in southern Africa (Maputo, Luanda, Sokhna hinterland) and to the case for private port operation in South Africa.",
+    "location": "Durban",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Transnet"
+    ],
+    "source_name": "Bloomberg via Insurance Journal",
+    "source_url": "https://www.insurancejournal.com/news/international/2026/12/07/894749.htm",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "ad-ports",
+    "country": "AE",
+    "category": "marine_services",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "Abu Dhabi Maritime (AD Ports Group) signs MoUs on electric seaglider/hydrofoil services and yacht mobility with RAK and Abu Dhabi Mobility",
+    "summary": "On the sidelines of the Abu Dhabi International Boat Show 2026, Abu Dhabi Maritime, the AD Ports Group subsidiary that regulates and manages the emirate's waterways, signed three agreements with the Integrated Transport Centre (Abu Dhabi Mobility). A five-party MoU with the Ras Al Khaimah Transport Authority, US seaglider maker REGENT Craft and VERSA Advanced Maritime Services will study high-speed electric seaglider and hydrofoil passenger routes between Abu Dhabi and Ras Al Khaimah, including demand, charging infrastructure, safety, cybersecurity and commercial viability. A second agreement with RAKTA streamlines entry/exit procedures and links digital systems for visiting foreign yachts between the two emirates, and a third with chart publisher Imray develops a navigation guide for Abu Dhabi waters. No financial terms were disclosed; the deals extend AD Ports Group's marine-services and leisure-maritime footprint across the UAE's northern emirates, an area where DP World's P&O Marinas and marine services also compete.",
+    "location": "Abu Dhabi / Ras Al Khaimah",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Integrated Transport Centre (Abu Dhabi Mobility)",
+      "Ras Al Khaimah Transport Authority",
+      "REGENT Craft",
+      "VERSA Advanced Maritime Services",
+      "Imray, Laurie, Norie & Wilson"
+    ],
+    "source_name": "Abu Dhabi Media Office",
+    "source_url": "https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-strengthens-next-generation-mobility-infrastructure-with-technology-driven-partnerships-for-sustainable-maritime-transport/",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "agl-bollore",
+    "country": "XX",
+    "category": "port_operations",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "regulatory",
+    "title": "Paris corruption trial over Bolloré's Lomé and Conakry port concessions (now AGL terminals) opens",
+    "summary": "The criminal trial of Vincent Bolloré and two former executives (Gilles Alix and Jean-Philippe Dorent) opened before the Paris tribunal correctionnel on 7 December 2026 and is scheduled to run until 17 December. The Parquet National Financier alleges that under-billed Havas campaign services for the 2010 Togo and Guinea presidential campaigns were rewarded with an extension of the Lomé port concession from 10 to 15 years, tax exemptions and the right to build a third quay, and with the award of the Conakry container terminal; Bolloré faces up to 10 years in prison and denies wrongdoing. The assets at issue are today AGL's Togo Terminal and Conakry Terminal, which MSC acquired with Bolloré Africa Logistics for EUR 5.7bn in 2022 (Bolloré SE itself settled for EUR 12m in 2021). A conviction would weigh on the legitimacy of two of AGL's flagship West African concessions, where DP World competes through its regional network.",
+    "location": "Paris (Lomé, Togo and Conakry, Guinea concessions)",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [],
+    "source_name": "Billionaires.Africa",
+    "source_url": "https://www.billionaires.africa/2026/12/06/french-billionaire-vincent-bollore-goes-on-trial-over-togo-port-bribery-charges/",
+    "source_date": "2026-12-06",
+    "confidence": "medium"
+  }
+]
