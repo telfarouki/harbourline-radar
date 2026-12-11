@@ -1,0 +1,151 @@
+[
+  {
+    "competitor": "adani-ports",
+    "country": "IN",
+    "category": "port_operations",
+    "event_date": "2026-12-06",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "APSEZ completes Rs 682 crore acquisition of 5 MMTPA Karanja Terminal, plans Rs 2,000 crore+ expansion to 10 MMTPA",
+    "summary": "On 6 December 2026 APSEZ announced completion of its acquisition of Karanja Terminal & Logistics (Karanja Creek, Raigad, Maharashtra, next to the JNPA/Nhava Sheva complex) for Rs 682.01 crore through the Corporate Insolvency Resolution Process, following NCLT Mumbai's approval of the resolution plan. The partly developed terminal has 5 MMTPA capacity with approvals for 1,000 m of waterfront and 200 acres of reclamation; APSEZ plans over Rs 2,000 crore of investment over ten years to modernise and expand it to 10 MMTPA. Karanja becomes APSEZ's 17th domestic port and strengthens its position in the Mumbai harbour region, where DP World operates Nhava Sheva (India) Gateway Terminal.",
+    "location": "Karanja Creek, Raigad, Maharashtra",
+    "value_usd_m": 81,
+    "capacity": "5 MMTPA now, 10 MMTPA planned; 1,000 m waterfront",
+    "partners": [
+      "Karanja Terminal & Logistics Pvt Ltd"
+    ],
+    "source_name": "ThePrint / PTI",
+    "source_url": "https://theprint.in/economy/adani-ports-acquires-karanja-terminal-for-rs-682-cr-plans-rs-2000-cr-expansion-near-mumbai/3118970/",
+    "source_date": "2026-12-06",
+    "confidence": "high"
+  },
+  {
+    "competitor": "agility",
+    "country": "XX",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Menzies Aviation (Agility) completes MACH cargo-handling platform roll-out across 53 airports",
+    "summary": "Agility-owned Menzies Aviation announced that its cloud-based Menzies Aviation Cargo Handling (MACH) platform has gone live at Entebbe International Airport, Uganda, completing a four-year roll-out programme begun in 2022 and taking the system to 53 airports worldwide. MACH replaces fragmented legacy systems with a single platform covering capacity planning, acceptance, warehouse operations, flight preparation, billing and customer service, and has processed more than 2.3 million tonnes of cargo to date; it was built with Wipro and CHAMP TGC and underpins the Menzies Customer Portal and Quick Pay (PayCargo). The milestone gives Agility's largest operating business a standardised digital foundation for its global air cargo handling network, including African stations, strengthening its position against DP World's air-cargo and logistics-park ambitions in Africa and the Gulf.",
+    "location": "Entebbe International Airport (final station); 53 airports globally",
+    "value_usd_m": null,
+    "capacity": "53 airports; >2.3 million tonnes of cargo processed on MACH since launch",
+    "partners": [
+      "Wipro",
+      "CHAMP TGC",
+      "PayCargo"
+    ],
+    "source_name": "Menzies Aviation",
+    "source_url": "https://menziesaviation.com/news/menzies-aviation-celebrates-mach-roll-out-across-53-airports/",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "cochin-shipyard",
+    "country": "IN",
+    "category": "drydocking",
+    "event_date": "2026-12-05",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "Cochin Shipyard invests Rs 14.47 crore in three maritime deep-tech startups under USHUS programme",
+    "summary": "Cochin Shipyard Limited signed equity investment agreements worth about Rs 14.47 crore (c. USD 1.7 million) with three Kerala-based deep-tech startups, Savtoa Software Technologies, Vashishtha Research and Skeyebots, under its USHUS startup engagement programme run with IIMK LIVE and IIT Madras. The programme funds technology solutions for the maritime and allied sectors. The move signals CSL diversifying into maritime technology and innovation alongside its shipbuilding and ship-repair core, as it scales up commercial and naval orders.",
+    "location": "Kochi",
+    "value_usd_m": 1.7,
+    "capacity": null,
+    "partners": [
+      "Savtoa Software Technologies",
+      "Vashishtha Research",
+      "Skeyebots",
+      "IIMK LIVE",
+      "IIT Madras"
+    ],
+    "source_name": "Cochin Shipyard Limited",
+    "source_url": "https://cochinshipyard.in/uploads/postcontent/41948e778adf6c86687c7db5e7d1dec6.pdf",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "damen",
+    "country": "NL",
+    "category": "drydocking",
+    "event_date": "2026-12-03",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Damen hands over and names MultiCat 2712 'Protunus' in Rotterdam",
+    "summary": "Damen Shipyards Group delivered and christened the MultiCat 2712 'Protunus' for Dutch operator Protunus B.V. (affiliate of Pro Liquid) at a ceremony in the Port of Rotterdam on 3 December 2026. The workboat has up to 32 tonnes bollard pull, an in-house NOx reduction system meeting IMO Tier III, and is built for worldwide offshore, dredging, salvage, terminal and liquid-cargo support in unrestricted waters. The order was signed in May 2026. The delivery reinforces Damen's lead in standardised multipurpose workboats for the port and offshore services segment.",
+    "location": "Port of Rotterdam",
+    "value_usd_m": null,
+    "capacity": "1 x MultiCat 2712, 32 t bollard pull",
+    "partners": [
+      "Protunus B.V.",
+      "Pro Liquid"
+    ],
+    "source_name": "Damen Shipyards Group",
+    "source_url": "https://www.damen.com/insights-center/news/new-damen-multicat-2712-protunus-christened-in-rotterdam",
+    "source_date": "2026-12-08",
+    "confidence": "high"
+  },
+  {
+    "competitor": "damen",
+    "country": "CL",
+    "category": "drydocking",
+    "event_date": "2026-12-09",
+    "date_precision": "day",
+    "event_type": "contract",
+    "title": "Damen signs contract with Chile's CPT Towage for ASD Tug 2312",
+    "summary": "Damen Shipyards Group signed a contract with CPT Towage (CPT Empresas Maritimas), a leading Chilean towage and salvage operator, for an ASD Tug 2312 of 22.18 m with up to 70 tonnes bollard pull. It is the first tug of this type in Chile and CPT's first Damen newbuild; delivery from stock is expected in Q1 2027, about five months after signing. Value was not disclosed. The deal extends Damen's harbour-tug footprint in Latin American port towage, a market where DP World's marine services arm is largely absent.",
+    "location": "Chile",
+    "value_usd_m": null,
+    "capacity": "1 x ASD Tug 2312, 70 t bollard pull",
+    "partners": [
+      "CPT Towage (CPT Empresas Maritimas)"
+    ],
+    "source_name": "Damen Shipyards Group",
+    "source_url": "https://www.damen.com/insights-center/news/damen-to-deliver-asd-tug-2312-for-cpt-towage",
+    "source_date": "2026-12-09",
+    "confidence": "high"
+  },
+  {
+    "competitor": "sohar",
+    "country": "OM",
+    "category": "free_economic_zones",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "SOHAR Freezone ranked 4th globally in fDi Global Free Zones of the Year 2026, named Middle East Industrial Zone of the Year",
+    "summary": "SOHAR Freezone announced on 7 December 2026 that it placed fourth worldwide in fDi Intelligence's Global Free Zones of the Year 2026 awards (second consecutive year in the top five) and won Industrial Zone of the Year 2026 for the Middle East, with further rankings for AI Readiness (6th) and Investor Aftercare (10th). The release reports USD 743 million of new investment commitments in 2026 across 10 agreements covering about 1.2 million sq m, including a USD 100m automotive park, a USD 50m zinc recycling facility and a USD 39m transformer plant, and flags the Hafeet Rail Oman-UAE link expected operational by end-2027. The recognition strengthens SOHAR's positioning as an industrial free-zone alternative to Jafza/DP World-run zones in the Gulf.",
+    "location": "SOHAR Port and Freezone, Suhar, Oman",
+    "value_usd_m": 743,
+    "capacity": "USD 743m new investment in 2026 across 10 agreements, ~1.2 million sq m",
+    "partners": [
+      "fDi Intelligence (Financial Times)",
+      "OPAZ"
+    ],
+    "source_name": "SOHAR Port and Freezone press release via CNW/Newswire",
+    "source_url": "https://www.newswire.ca/news-releases/sohar-freezone-ranks-fourth-globally-in-fdi-magazine-s-2026-awards-812136119.html",
+    "source_date": "2026-12-07",
+    "confidence": "high"
+  },
+  {
+    "competitor": "svitzer",
+    "country": "CN",
+    "category": "marine_services",
+    "event_date": "2026-12-07",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "Svitzer orders six more TRAnsverse 3200 escort tugs from China's Yuexin Shipbuilding",
+    "summary": "Svitzer placed an order with Yuexin Shipbuilding (China) for six 32-metre TRAnsverse 3200 escort tugs (Robert Allan Ltd design, escort notation, Karmoy render-recovery winches), its first construction partnership with the yard. Deliveries are scheduled to begin in H2 2028 and the order lifts Svitzer's TRAnsverse newbuilding programme to 28 vessels across Cheoy Lee, Swan Defence, Cochin Shipyard, Rio Maguari and now Yuexin. Deployment markets and contract value were not disclosed. The programme keeps Svitzer, the world's largest towage operator, renewing its fleet with escort-capable tugs that compete directly with P&O Maritime Logistics in port and terminal towage.",
+    "location": "Yuexin Shipbuilding, China",
+    "value_usd_m": null,
+    "capacity": "6 x 32 m TRAnsverse 3200 escort tugs; programme total 28 vessels",
+    "partners": [
+      "Yuexin Shipbuilding",
+      "Robert Allan Ltd"
+    ],
+    "source_name": "Baird Maritime",
+    "source_url": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/svitzer-transverse-3200-tug-order",
+    "source_date": "2026-12-07",
+    "confidence": "medium"
+  }
+]
