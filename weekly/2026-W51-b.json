@@ -1,0 +1,234 @@
+[
+  {
+    "competitor": "tanger-med",
+    "country": "MA",
+    "category": "port_operations",
+    "event_date": "2026-12-18",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "Moroccan state consolidates port holdings under TMSA: Tanger Med takes majority control of Marsa Maroc, lifts stakes in TMPA and Nador West Med",
+    "summary": "In a joint statement on 18 December 2026, the Moroccan state (via ANGSPE) and Tanger Med Special Agency (TMSA) announced completed transactions transferring the state's direct port holdings to TMSA Holding: the state's entire 12.36% direct stake in Tanger Med Port Authority (TMSA now 70.2%, up from 57.8%), more than 15% of Marsa Maroc (TMSA rising from 35% to over 50%, giving majority control of Morocco's national terminal operator), and a 21.85% stake in Nador West Med (TMSA from 14.6% to 33.1%, with the state remaining largest shareholder). Values were not disclosed. The move creates a single national port, logistics and industrial group controlling Tanger Med, Marsa Maroc's domestic terminal network and a growing share of the new Nador West Med transhipment hub - a strengthened Mediterranean/West Africa competitor to DP World's Jebel Ali-centred and African transhipment networks.",
+    "location": "Tangier / Casablanca / Nador",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "ANGSPE (Moroccan state)",
+      "Marsa Maroc",
+      "Tanger Med Port Authority",
+      "Nador West Med"
+    ],
+    "source_name": "Le360",
+    "source_url": "https://en.le360.ma/economy/ports-and-logistics-morocco-consolidates-its-state-owned-assets-under-tmsa-holding_SCTHUFWTH5HEFHI65GYERTALZU/",
+    "source_date": "2026-12-18",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "yilport",
+    "country": "IT",
+    "category": "port_operations",
+    "event_date": "2026-12-17",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "Yilport's San Cataldo Container Terminal sues Taranto port authority over 5-year dredging delay",
+    "summary": "Yilport Holding subsidiary San Cataldo Container Terminal (SCCT), concessionaire of Taranto's Molo Polisettoriale under a 49-year concession awarded in 2019, has filed legal proceedings against the Port System Authority of the Ionian Sea (AdSP), announced 17 December 2026. SCCT seeks a court order compelling the AdSP to complete dredging (originally due 31 December 2021, now a ~EUR 65m, 1.8m m3 project not expected before 2027-28), a finding of contractual liability, damages, and a declaration that variable concession fees are not payable until dredging is done; the AdSP had already called a EUR 3m guarantee over missed traffic targets (120k TEU year one, 245k year two). Yilport says SCCT's costs are becoming unsustainable, putting 100+ jobs at risk, while remaining open to dialogue on a concession revision. The dispute signals deepening trouble at one of Yilport's flagship Mediterranean transhipment bets, a hub that competes for the same Med relay cargo as DP World's Mediterranean terminals.",
+    "location": "Taranto",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Port System Authority of the Ionian Sea (AdSP)"
+    ],
+    "source_name": "Port Technology International",
+    "source_url": "https://www.porttechnology.org/news/ports-and-terminals/yilport-taranto-legal-action/",
+    "source_date": "2026-12-18",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "adani-ports",
+    "country": "IN",
+    "category": "port_operations",
+    "event_date": "2026-12-18",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "NCLT approves APSEZ's Rs 85 crore resolution plan for insolvent Tuticorin Coal Terminal (7 MMTPA)",
+    "summary": "On 18 December 2026 the NCLT Mumbai Bench approved Adani Ports & SEZ's resolution plan for Tuticorin Coal Terminal Pvt Ltd (TCTPL), the insolvent concessionaire of a partly built 7 MMTPA dry-bulk terminal at V.O. Chidambaranar Port (Tuticorin), Tamil Nadu. The plan, already cleared by the Committee of Creditors, involves a cash payment of about Rs 85 crore (~USD 10m); APSEZ says it will complete the remaining construction, and implementation still requires V.O. Chidambaranar Port Authority consent to the change of control. TCTPL had been in insolvency since February 2020 and APSEZ's earlier late bid was rejected in May 2025 before a fresh process in July 2025. It is APSEZ's second distressed-asset terminal acquisition in India in two weeks after Karanja, extending its string-of-pearls strategy on India's east coast where DP World has no bulk presence.",
+    "location": "Tuticorin (Thoothukudi)",
+    "value_usd_m": 10,
+    "capacity": "7 MMTPA dry bulk",
+    "partners": [
+      "V.O. Chidambaranar Port Authority",
+      "Committee of Creditors of TCTPL"
+    ],
+    "source_name": "Multibagg (stock exchange filing summary)",
+    "source_url": "https://multibagg.ai/market-pulse/articles/apsez-nclt-tctpl-resolution-plan-announcement",
+    "source_date": "2026-12-18",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "svitzer",
+    "country": "AU",
+    "category": "marine_services",
+    "event_date": "2026-12-14",
+    "date_precision": "day",
+    "event_type": "concession_award",
+    "title": "Svitzer wins 10-year exclusive harbour towage licence at Port of Gladstone with 11 new TRAnsverse tugs",
+    "summary": "Gladstone Ports Corporation selected Svitzer through a commercial tender for a 10-year exclusive harbour towage licence starting 1 January 2029, displacing incumbent Boluda Towage Australia. Svitzer will deploy 11 new Robert Allan-designed TRAnsverse tugs (from its 28-vessel newbuild programme at Cochin Shipyard, Cheoy Lee and Yuexin) and build a Maritime Centre of Excellence with simulator training in Gladstone. The award is Svitzer's second Australian port after Newcastle (2025) and a direct competitive loss for Boluda; it strengthens a rival to P&O Maritime Logistics in the Australian bulk-port towage market.",
+    "location": "Gladstone, Queensland",
+    "value_usd_m": null,
+    "capacity": "11 TRAnsverse tugs; 10-year licence from 1 Jan 2029",
+    "partners": [
+      "Gladstone Ports Corporation"
+    ],
+    "source_name": "Baird Maritime",
+    "source_url": "https://www.bairdmaritime.com/tugs/harbour-tugs-and-operation/svitzer-gladstone-towage-licence",
+    "source_date": "2026-12-16",
+    "confidence": "high"
+  },
+  {
+    "competitor": "svitzer",
+    "country": "SE",
+    "category": "marine_services",
+    "event_date": "2026-12-14",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Svitzer Balder, world's largest battery-electric escort tug, arrives at Port of Gothenburg",
+    "summary": "Svitzer's 35 m TRAnsverse escort tug Svitzer Balder arrived in Gothenburg on 14 December after a 32-day voyage from Uzmar shipyard in Turkey, ahead of entering service escorting VLCCs at Scandinavia's largest port. The ice-class tug has 85 t bollard pull, a 6,000 kWh AYK battery pack with three 2,000 kW diesel range extenders, and is expected to perform about 90% of jobs on battery alone. It is the most powerful battery-electric escort tug in service and a flagship for Svitzer's decarbonised towage offer, a differentiator versus P&O Maritime Logistics' conventional fleets.",
+    "location": "Gothenburg",
+    "value_usd_m": null,
+    "capacity": "85 t bollard pull; 6,000 kWh battery",
+    "partners": [
+      "Port of Gothenburg",
+      "Uzmar"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
+    "source_date": "2026-12-15",
+    "confidence": "high"
+  },
+  {
+    "competitor": "boskalis-smit",
+    "country": "DE",
+    "category": "marine_services",
+    "event_date": "2026-12-16",
+    "date_precision": "day",
+    "event_type": "contract",
+    "title": "Boskalis–DEME JV wins two-year Elbe River maintenance dredging contract (EUR 50-150m)",
+    "summary": "A joint venture of Boskalis and DEME was awarded a 'sizable' (Boskalis definition EUR 50-150 million) contract by Wasserstrassen- und Schifffahrtsamt Elbe-Nordsee for maintenance dredging of the 116 km tidal Elbe fairway between the North Sea and the Port of Hamburg over 2027-2029. Boskalis will deploy a large trailing suction hopper dredger plus support equipment, extending its German portfolio after Weser, Aussenems, Emden and Wilhelmshaven work. The contract secures access-channel maintenance for Germany's largest container port, where DP World is not an operator.",
+    "location": "Hamburg / Elbe estuary",
+    "value_usd_m": null,
+    "capacity": "116 km tidal fairway; 2027-2029",
+    "partners": [
+      "DEME",
+      "WSA Elbe-Nordsee"
+    ],
+    "source_name": "DredgeWire",
+    "source_url": "https://dredgewire.com/boskalis-secures-e50-mm-contract-for-maintenance-dredging-on-the-elbe-river-in-germany/",
+    "source_date": "2026-12-16",
+    "confidence": "high"
+  },
+  {
+    "competitor": "cochin-shipyard",
+    "country": "IN",
+    "category": "drydocking",
+    "event_date": "2026-12-14",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Cochin Shipyard launches three green vessels for European clients on a single day",
+    "summary": "On 14 December Cochin Shipyard simultaneously launched three export newbuilds from its Kochi building dock: the first of two 138 m hydrogen-fuel-cell SeaShuttle container feeders (814 TEU) for Samskip, the second hybrid-electric VARD 4 19 SOV for North Star Shipping (for Siemens Gamesa at East Anglia THREE), and the hybrid CSOV Pelagic Wahoo (Kongsberg UT 5520 MH) for Pelagic Wind Services. The triple launch underlines CSL's growing position in high-spec European offshore-wind and zero-emission tonnage, the same commercial newbuild segment Drydocks World targets in the Gulf; CSL is also DP World's JV partner at the Kochi ISRF.",
+    "location": "Kochi",
+    "value_usd_m": null,
+    "capacity": "3 vessels: 814 TEU H2 feeder, 80-berth SOV, 120-POB CSOV",
+    "partners": [
+      "Samskip",
+      "North Star Shipping",
+      "Pelagic Wind Services"
+    ],
+    "source_name": "Indian Masterminds / Cochin Shipyard news release",
+    "source_url": "https://indianmasterminds.com/news/cochin-shipyard-launches-three-green-vessels-european-clients-258484/",
+    "source_date": "2026-12-15",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "kuehne-nagel",
+    "country": "DK",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-17",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "Kuehne+Nagel agrees to acquire Danish road logistics group FREJA from USTC",
+    "summary": "Kuehne+Nagel announced an agreement to acquire 100% of FREJA Transport & Logistics Holding A/S from Danish family-owned USTC (Østergaard family). FREJA has about 1,200 employees, turnover of CHF 715m (FY May 2025–Apr 2026) and operations in seven countries across the Nordics, Poland, China and the Netherlands, with a core in LTL/FTL/groupage road logistics plus contract, air, sea and project forwarding. Price was not disclosed; K+N says the deal is immediately earnings-accretive and closes subject to regulatory approvals. It fills the Nordic gap in K+N's European road network and signals renewed M&A appetite among the big forwarders DP World Logistics competes with in Europe.",
+    "location": "Nordics / Denmark",
+    "value_usd_m": null,
+    "capacity": "FREJA: ~1,200 staff, CHF 715m turnover, 7 countries",
+    "partners": [
+      "USTC (A/S United Shipping & Trading Company)",
+      "FREJA Transport & Logistics"
+    ],
+    "source_name": "Kuehne+Nagel newsroom",
+    "source_url": "https://newsroom.kuehne-nagel.com/kuehnenagel-to-acquire-freja-a-strategic-investment-strengthening-the-road-network-in-the-nordics-to-accelerate-profitable-growth/",
+    "source_date": "2026-12-17",
+    "confidence": "high"
+  },
+  {
+    "competitor": "dhl",
+    "country": "CN",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-10",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "DHL Global Forwarding and Sinotrans Engineering Logistics sign MoU to expand industrial project logistics cooperation",
+    "summary": "DHL Global Forwarding and Sinotrans Engineering Logistics, the project logistics arm of China Merchants Group's Sinotrans, signed a Memorandum of Understanding (Bonn/Beijing) to cooperate across the full project-logistics chain: customs clearance, marine chartering, international transport of heavy/oversized cargo and inland transport, targeting Chinese companies expanding abroad. It extends a February 2026 group-level DHL–Sinotrans MoU covering forwarding, contract logistics and air capacity. DHL Industrial Projects operates in 50+ countries; no financial terms were disclosed. The tie-up with a China Merchants affiliate strengthens DHL's position in Chinese outbound project cargo, a segment DP World also targets via its logistics and port network.",
+    "location": "Beijing",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Sinotrans Engineering Logistics",
+      "Sinotrans",
+      "China Merchants Group"
+    ],
+    "source_name": "DHL Group press release",
+    "source_url": "https://group.dhl.com/content/dam/deutschepostdhl/en/media-relations/press-releases/2026/pr-dfg-sinotrans-dhl-global-forwarding-expand-cooperation-in-industrial-project-logistics-20261210.pdf",
+    "source_date": "2026-12-10",
+    "confidence": "high"
+  },
+  {
+    "competitor": "maersk-logistics",
+    "country": "CN",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-09",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "Maersk and CIMC Wetrans open majority-owned StarTrans logistics joint venture at Tianjin Port",
+    "summary": "Maersk and CIMC Wetrans Logistics Technology officially opened Tianjin StarTrans Logistics Services Co., Ltd., described as Maersk's first majority-owned logistics and services joint venture in Greater China. Based at Tianjin Port, StarTrans operates a 125,000 sqm container depot and 20,000 sqm of warehousing, offering depot, warehousing, reefer/cold-chain support and coordinated container handling, linking ocean freight with inland logistics, distribution and customs clearance for the Beijing-Tianjin-Hebei and Northwest China hinterland. Ownership split and investment were not disclosed. It deepens Maersk's landside footprint in North China, a region where DP World has limited presence.",
+    "location": "Tianjin",
+    "value_usd_m": null,
+    "capacity": "125,000 sqm depot + 20,000 sqm warehouse",
+    "partners": [
+      "CIMC Wetrans Logistics Technology (CIMC Group)"
+    ],
+    "source_name": "Maersk press release",
+    "source_url": "https://www.maersk.com/news/articles/2026/12/09/maersk-cimc-wetrans-logistics-joint-venture-tianjin-china",
+    "source_date": "2026-12-09",
+    "confidence": "high"
+  },
+  {
+    "competitor": "maersk-logistics",
+    "country": "AU",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-10",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "PUMA inaugurates Maersk-operated automated distribution centre in Melbourne",
+    "summary": "PUMA formally inaugurated its new automated distribution centre in Melbourne, Australia, which Maersk operates as PUMA's contract-logistics partner after five months of live operation. The site consolidates two former manual warehouses and runs on an AutoStore system with 65 R5+ robots and nine picking ports serving retail, B2B and e-commerce orders, designed for about 14,500 order lines per day with room to add ports and storage. Maersk has also taken over three further PUMA AutoStore facilities in the US, extending a multi-region partnership announced in September. Investment and contract term were not disclosed. It shows Maersk winning automated omnichannel warehousing mandates in Oceania, a market where DP World Logistics has a growing contract-logistics presence.",
+    "location": "Melbourne",
+    "value_usd_m": null,
+    "capacity": "~14,500 order lines/day; 65 AutoStore robots",
+    "partners": [
+      "PUMA",
+      "AutoStore"
+    ],
+    "source_name": "Maersk press release",
+    "source_url": "https://www.maersk.com/news/articles/2026/12/10/puma-opens-automated-distribution-centre-australia-maersk",
+    "source_date": "2026-12-10",
+    "confidence": "high"
+  }
+]
