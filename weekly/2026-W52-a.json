@@ -1,0 +1,145 @@
+[
+  {
+    "competitor": "psa",
+    "country": "IN",
+    "category": "port_operations",
+    "event_date": "2026-12-16",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "PSA Mumbai (BMCT) crosses 3 million TEU in a calendar year for the first time, inaugurates 25 electric prime movers",
+    "summary": "On 16 December 2026 PSA Mumbai (Bharat Mumbai Container Terminals at JNPA) handled its 3 millionth TEU of 2026, the first time the terminal has exceeded 3m TEU in a single year, with volumes up more than 20% on 2025 and reinforcing its position as India's largest container terminal. The milestone was marked with JNPA Chairman Gaurav Dayal and PSA Regional CEO Vincent Ng, and 25 new electric prime movers were inaugurated. Capacity additions in 2026 included four new quay cranes (18 to 22), 32 gate lanes and Dedicated Freight Corridor rail operations on six tracks. Significant for DP World, whose Nhava Sheva terminals compete directly with BMCT at JNPA.",
+    "location": "Bharat Mumbai Container Terminals, Jawaharlal Nehru Port, Navi Mumbai",
+    "value_usd_m": null,
+    "capacity": "3m+ TEU handled in 2026 (first time); 22 quay cranes",
+    "partners": [
+      "Jawaharlal Nehru Port Authority"
+    ],
+    "source_name": "PSA International (globalpsa.com)",
+    "source_url": "https://www.globalpsa.com/psa-mumbai-celebrates-record-3-million-teus/",
+    "source_date": "2026-12-18",
+    "confidence": "high"
+  },
+  {
+    "competitor": "cma-cgm",
+    "country": "US",
+    "category": "port_operations",
+    "event_date": "2026-12-17",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "CMA CGM and Fenix Marine Services unveil $1bn 'Pier 300: NextGen' expansion at Port of Los Angeles",
+    "summary": "CMA CGM Group and its terminal subsidiary Fenix Marine Services (FMS, part of the CMA CGM–Stonepeak United Ports LLC JV, 75% CMA CGM) announced a planned modernisation of the Pier 300 terminal at the Port of Los Angeles, co-funded with $500m from CMA CGM and $500m from the Port. The project adds a fully electric facility on an unused 40-acre section, a fifth berth for the largest transpacific vessels, up to eight STS cranes (five to be ordered shortly), wharf reinforcement and dredging, lifting annual capacity by about 30% (~600,000 TEU). Subject to approvals, construction starts in 2028 with the new berth operational in early 2030. It entrenches CMA CGM as a major US West Coast gateway operator in a market where DP World has no terminal presence.",
+    "location": "Pier 300, Port of Los Angeles",
+    "value_usd_m": 1000,
+    "capacity": "+600,000 TEU/yr (~30% uplift)",
+    "partners": [
+      "Port of Los Angeles",
+      "Fenix Marine Services",
+      "United Ports LLC (Stonepeak)"
+    ],
+    "source_name": "CMA CGM Group press release",
+    "source_url": "https://www.cmacgm-group.com/en/news-media/cma-cgm-and-fenix-marine-services-announce-planned-modernization-pier-300",
+    "source_date": "2026-12-17",
+    "confidence": "high"
+  },
+  {
+    "competitor": "cma-cgm",
+    "country": "CL",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-16",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "CMA CGM's CEVA Logistics completes three finished-vehicle logistics acquisitions in Chile",
+    "summary": "CEVA Logistics (CMA CGM) acquired the remaining 50% of its Chilean JV Transauto BSM Logística from the Ovalle family and bought outright two family-owned firms, Transportes Transauto and Transporte y Logística Automotriz. CEVA gains sole control of a vehicle compound and storage facilities for nearly 10,000 cars plus a fleet of trucks and car-transport trailers; about 120 employees join. Terms were not disclosed. The deals deepen CEVA's landside finished-vehicle logistics in Latin America, pairing with CMA CGM's car-carrier and containerised vehicle shipping, in a segment where DP World Logistics is also building automotive capability.",
+    "location": "Chile",
+    "value_usd_m": null,
+    "capacity": "~10,000-vehicle storage compound",
+    "partners": [],
+    "source_name": "AJOT (CEVA Logistics release)",
+    "source_url": "https://www.ajot.com/news/ceva-logistics-strengthens-position-in-latin-american-finished-vehicle-logistics-with-acquisitions-in-chile",
+    "source_date": "2026-12-16",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "cma-cgm",
+    "country": "MZ",
+    "category": "feedering",
+    "event_date": "2026-12-18",
+    "date_precision": "day",
+    "event_type": "service_launch",
+    "title": "CMA CGM launches dedicated Mozambique–Afungi coastal service for the Mozambique LNG project",
+    "summary": "CMA CGM announced two dedicated services into Afungi, the gateway for TotalEnergies' $20bn Mozambique LNG construction site in Cabo Delgado: a Mozambique–Afungi service linking Maputo, Nacala and Pemba to Afungi, alongside the Kenya–Afungi link from Mombasa (the Mombasa feeder, MOMAF1, had been flagged in late November). The services, starting December 2026, carry construction materials, machinery, industrial equipment and spare parts, with out-of-gauge cargo on request. The move matches MSC's Afungi Shuttle launched in July 2026 and positions CMA CGM in East African project-cargo feedering, a niche relevant to Unifeeder's regional ambitions.",
+    "location": "Afungi / Maputo / Nacala / Pemba, Mozambique",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "TotalEnergies (Mozambique LNG project)"
+    ],
+    "source_name": "Food Business Middle East & Africa",
+    "source_url": "https://www.foodbusinessmea.com/cma-cgm-launches-two-dedicated-services-to-afungi-lng-hub/",
+    "source_date": "2026-12-18",
+    "confidence": "low"
+  },
+  {
+    "competitor": "cma-cgm",
+    "country": "CN",
+    "category": "marine_services",
+    "event_date": "2026-12-16",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "CMA CGM, SIPG and Shanghai Electric complete world-record 8,352-tonne biomethanol bunkering in Shanghai",
+    "summary": "On 16 December the 15,000 TEU methanol dual-fuel CMA CGM ANDROMAQUE (PEX 2 Asia–Caribbean service) took on about 8,352 tonnes of biomethanol at the Port of Shanghai, the largest single biomethanol bunkering to date, beating the 8,016-tonne record set in August 2026. Partners were Shanghai International Port Group (SIPG) and Shanghai Electric, whose Taonan facility in Jilin supplied most of the fuel. CMA CGM says it targets 200 low-carbon-capable vessels by 2031; the operation cements Shanghai as a green-methanol bunkering hub, a marine-services segment where Gulf ports (including DP World's Jebel Ali) are seeking to compete.",
+    "location": "Port of Shanghai",
+    "value_usd_m": null,
+    "capacity": "8,352 t biomethanol single bunkering",
+    "partners": [
+      "Shanghai International Port Group (SIPG)",
+      "Shanghai Electric Group"
+    ],
+    "source_name": "CMA CGM Group press release",
+    "source_url": "https://www.cmacgm-group.com/en/news-media/world-record-cma-cgm-sipg-and-shanghai-electric-complete-largest-ever-biomethanol-bunkering-operation",
+    "source_date": "2026-12-17",
+    "confidence": "high"
+  },
+  {
+    "competitor": "eurogate",
+    "country": "IT",
+    "category": "port_operations",
+    "event_date": "2026-12-19",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "Contship/Eurogate's La Spezia Container Terminal kicks off production of 22 ZPMC cranes for EUR 90m Ravano expansion",
+    "summary": "La Spezia Container Terminal (LSCT, 60% Contship Italia - itself owned by Eurokai/Eurogate - and 40% MSC) held the kick-off meeting at ZPMC's plants in China, starting production of 22 new cranes for the Ravano pier project: four ship-to-shore quay cranes (automation-ready) and 18 cabinless yard cranes, worth about EUR 90m, with production and delivery over 48 months. Civil works on the Ravano expansion began on 1 December 2026; LSCT targets capacity of 1.8-2.0m TEU/yr versus 1.2-1.25m today, with cranes arriving August-October 2028. Exact date of the kick-off meeting was not stated; reported 19 December 2026. Strengthens a Contship/MSC gateway in the Ligurian range where DP World has no terminal presence.",
+    "location": "La Spezia, Ravano terminal",
+    "value_usd_m": 98,
+    "capacity": "1.8-2.0m TEU/yr target (from 1.2-1.25m)",
+    "partners": [
+      "Contship Italia",
+      "MSC / Terminal Investment Ltd (40% of LSCT)",
+      "ZPMC"
+    ],
+    "source_name": "Shipping Italy",
+    "source_url": "https://www.shippingitaly.it/2026/12/19/lautomatizzazione-del-la-spezia-container-terminal-prende-il-via-in-cina",
+    "source_date": "2026-12-19",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "ictsi",
+    "country": "EC",
+    "category": "port_operations",
+    "event_date": "2026-12-17",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "ICTSI's Contecon Guayaquil sets Ecuador single-call record of 11,916 TEU on Wan Hai A07",
+    "summary": "Contecon Guayaquil (CGSA), ICTSI's Ecuadorian terminal, handled 11,916 TEU during a single call of Wan Hai Lines' Wan Hai A07 on the WSA2 Asia-South America West Coast service (Wan Hai, COSCO, PIL, Evergreen, Yang Ming), a new national record. The WSA2 loop returned to CGSA in November 2024 and ICTSI had already reported a single-call record and 46% route volume growth in 2025. Exact call date not stated; reported 17 December 2026. Relevant to DP World's Posorja terminal, CGSA's direct competitor for Guayaquil-area volumes.",
+    "location": "Guayaquil, Contecon Guayaquil",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Wan Hai Lines"
+    ],
+    "source_name": "MundoMaritimo",
+    "source_url": "https://mundomaritimo.cl/noticias/contecon-guayaquil-establece-record-nacional-al-movilizar-11916-teus-en-una-sola-recalada",
+    "source_date": "2026-12-17",
+    "confidence": "medium"
+  }
+]
