@@ -1,0 +1,142 @@
+[
+  {
+    "competitor": "yilport",
+    "country": "IT",
+    "category": "port_operations",
+    "event_date": "2026-12-23",
+    "date_precision": "day",
+    "event_type": "exit_or_loss",
+    "title": "Taranto port authority starts proceedings to revoke Yilport's San Cataldo Container Terminal concession",
+    "summary": "The Port System Authority of the Ionian Sea (AdSPMI) announced it has opened proceedings to revoke the 49-year concession (granted July 2019) held by San Cataldo Container Terminal (SCCT), Yilport's Taranto operating company, citing failure to meet contractual container-traffic and investment commitments. SCCT handled only 15,885 TEU in Mar 2025–Feb 2026 against a guaranteed minimum of 245,000 TEU/yr; the authority had already called a EUR 3.05m bank guarantee in July and rejected SCCT's 17 November request to suspend its obligations pending dredging. The move follows SCCT's own lawsuit (announced 16 Dec) to compel the long-delayed dredging; the concession remains in force while SCCT's submissions are reviewed, and unions have sought urgent talks over ~140 jobs. Signals a possible Yilport exit from its only Italian terminal, which it had positioned as a Mediterranean transshipment hub competing with DP World's regional assets.",
+    "location": "Port of Taranto",
+    "value_usd_m": null,
+    "capacity": "SCCT guaranteed minimum 245,000 TEU/yr; actual 15,885 TEU (Mar 2025–Feb 2026)",
+    "partners": [
+      "Port System Authority of the Ionian Sea (AdSPMI)",
+      "San Cataldo Container Terminal (SCCT)"
+    ],
+    "source_name": "Baird Maritime / WorldCargo News",
+    "source_url": "https://www.bairdmaritime.com/shipping/ports/taranto-yilport-terminal-concession-revocation",
+    "source_date": "2026-12-24",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "sohar",
+    "country": "OM",
+    "category": "port_operations",
+    "event_date": "2026-12-21",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "SOHAR in talks with operators for new container terminal adding 4.5m+ TEU",
+    "summary": "SOHAR Port and Freezone CEO Dr Raid al Rubaiey disclosed at the Omani Economic Association's 33rd Economic Council in Muscat (Monday 21 Dec) that SOHAR is negotiating with prospective operators for an additional container terminal of more than 4.5 million TEU annual capacity; operators, investment value and timeline were not disclosed. This is on top of the ongoing expansion of the existing Hutchison-run terminal from ~1.2m to 2.2m TEU (Hutchison committed a further USD 235m to Terminal C in Nov 2026) and the proposed USD 400m Asyad–CMA CGM multipurpose terminal. SOHAR handled 967,300 TEU in Jan–Oct 2026 (+40.6%) as Hormuz disruption diverts cargo to ports outside the strait; a 4.5m+ TEU terminal would make SOHAR a direct transshipment rival to Jebel Ali and Khorfakkan.",
+    "location": "Sohar Port",
+    "value_usd_m": null,
+    "capacity": ">4.5 million TEU/yr (new terminal); existing terminal expanding 1.2m to 2.2m TEU",
+    "partners": [],
+    "source_name": "Oman Observer",
+    "source_url": "https://www.omanobserver.om/article/1201519/business/sohar-advances-plans-for-major-container-expansion",
+    "source_date": "2026-12-22",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "boluda",
+    "country": "UA",
+    "category": "marine_services",
+    "event_date": "2026-12-18",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "Boluda Towage acquires Ukraine's largest tug operator LBSH, entering the Black Sea",
+    "summary": "Boluda Towage (49% owned by MSC) acquired LBSH, Ukraine's largest harbour towage operator, via its Luxembourg vehicle BT Black Sea; the deal was announced 18 December 2026 after Ukraine's competition authority cleared it on 8 October. LBSH (founded 2017 by people linked to port group TIS) operates four tugs based in Odesa and serves Pivdennyi, Chornomorsk, Odesa, Mykolaiv and Kherson, acting as exclusive towage provider to container lines calling Ukraine; H1 2026 revenue was UAH 460m with net profit UAH 107m. Price undisclosed. It is Boluda's first Black Sea foothold and dovetails with MSC's 51% stake in the TIS container terminal at Pivdennyi, which MSC took after DP World exited Ukraine in March 2026 — tightening the MSC/Boluda grip on the port-services chain in a market DP World left.",
+    "location": "Odesa / Pivdennyi, Ukraine",
+    "value_usd_m": null,
+    "capacity": "4 harbour tugs; 5 Ukrainian Black Sea ports",
+    "partners": [
+      "MSC",
+      "LBSH"
+    ],
+    "source_name": "Boluda Corporación Marítima",
+    "source_url": "https://www.boluda.com.es/en/2026/12/boluda-towage-acquires-ukrainian-towage-operator-lbsh-marking-its-entry-into-the-black-sea/",
+    "source_date": "2026-12-18",
+    "confidence": "high"
+  },
+  {
+    "competitor": "boluda",
+    "country": "PT",
+    "category": "marine_services",
+    "event_date": "2026-12-17",
+    "date_precision": "day",
+    "event_type": "regulatory",
+    "title": "Boluda re-files with Portuguese competition authority to buy three Remolcanosa towage subsidiaries",
+    "summary": "On 17 December 2026 Boluda Towage Portugal notified Portugal's Autoridade da Concorrência (case Ccent 88/2025) of its planned acquisition of sole control of Tinita, Rebonave and Multisub — harbour towage providers at Aveiro, Figueira da Foz, Lisbon, Setúbal and Viana do Castelo that also offer ocean towing, salvage, mooring, diving and ship repair. The filing is a scaled-down retry after the AdC prohibited Boluda's acquisition of parent Remolcanosa Portugal in May 2026; interested parties have 10 working days to comment. Value undisclosed. Signals Boluda's persistence in consolidating Iberian harbour towage despite antitrust pushback.",
+    "location": "Lisbon / Setúbal / Aveiro, Portugal",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Tinita",
+      "Rebonave",
+      "Multisub"
+    ],
+    "source_name": "Dealroom News",
+    "source_url": "https://dealroom.co/news/184106-boluda-returns-to-portugal-s-regulator-to-buy-three-towage-firms",
+    "source_date": "2026-12-22",
+    "confidence": "low"
+  },
+  {
+    "competitor": "boskalis-smit",
+    "country": "NL",
+    "category": "marine_services",
+    "event_date": "2026-12-18",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "Boskalis to move corporate seat from the Netherlands to Luxembourg after 116 years",
+    "summary": "Boskalis announced via the Dutch Staatscourant on 18 December 2026 that it is relocating its corporate domicile/head office from Papendrecht to Luxembourg, citing the need for a 'stable and internationally oriented business climate' and predictable legal frameworks; supervisory board chair Peter Berdowski has criticised the Dutch WAMCA mass-claims law and sustainability due-diligence rules. Operations and most of its ~11,700 staff are expected to remain in the Netherlands; timing is not yet fixed. Dutch finance minister Eelco Heinen called it 'the wrong trend'. Follows Boskalis's 2024 partial HQ expansion to Abu Dhabi and puts it alongside Jan De Nul in Luxembourg — relevant to how the dredging/salvage leader prices risk on international (incl. Gulf) bids where DP World ports are clients.",
+    "location": "Papendrecht, Netherlands → Luxembourg",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "HAL Investments"
+    ],
+    "source_name": "DutchNews.nl",
+    "source_url": "https://www.dutchnews.nl/2026/12/dredging-firm-boskalis-leaves-nl-after-116-years/",
+    "source_date": "2026-12-18",
+    "confidence": "high"
+  },
+  {
+    "competitor": "asry",
+    "country": "OM",
+    "category": "drydocking",
+    "event_date": "2026-12-21",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "ASRY and Seven Seas Group sign agreements to form ASRY Oman and operate Al Musannah shipyard",
+    "summary": "Bahrain's ASRY signed two agreements with Omani industrial/maritime conglomerate Seven Seas Group: one establishing a joint venture, 'ASRY Oman', for shipbuilding, maintenance and repair, and a second under which ASRY Oman will manage, operate and develop the Al Musannah Shipbuilding and Repair Yard in South Al Batinah (~120 km west of Muscat, on the Gulf of Oman). Signing took place at Seven Seas HQ in Oman with Sayyid Shihab bin Tariq Al Said and ASRY chairman Ayman Almoayed present. Investment value, ownership split and timeline undisclosed. Gives ASRY a repair base outside the Strait of Hormuz and a second GCC yard, competing for Gulf of Oman / Arabian Sea repair work with Drydocks World and Asyad Drydock (Duqm).",
+    "location": "Al Musannah, South Al Batinah, Oman",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Seven Seas Group"
+    ],
+    "source_name": "Splash247",
+    "source_url": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/",
+    "source_date": "2026-12-22",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "ceva-logistics",
+    "country": "ES",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-16",
+    "date_precision": "day",
+    "event_type": "expansion",
+    "title": "CEVA Logistics expands Tarragona e-commerce hub to 65,000 sqm, adding 1,000 jobs",
+    "summary": "CEVA Logistics (CMA CGM) announced the full start-up of its expanded multi-client e-commerce contract-logistics hub at La Bisbal del Penedes, Tarragona (Catalonia), growing the site from an initial 18,000 sqm (opened end-2024) to 65,000 sqm and creating around 1,000 jobs. The facility runs two synchronised automated sorters plus VNA racking served by automated guided vehicles, with capacity of up to 8 million units per week and ~150 trucks/day at peak. Positioned as a key step in CEVA's Iberian growth strategy, it strengthens CMA CGM's contract-logistics footprint in Spain's Mediterranean corridor, where DP World operates Tarragona and Valencia-area logistics; investment value was not disclosed.",
+    "location": "La Bisbal del Penedes, Tarragona",
+    "value_usd_m": null,
+    "capacity": "65,000 sqm; up to 8 million units/week; ~150 trucks/day at peak",
+    "partners": [],
+    "source_name": "CEVA Logistics press release",
+    "source_url": "https://www.cevalogistics.com/news-and-media/newsroom/press-release/ceva-logistics-expands-iberian-footprint",
+    "source_date": "2026-12-16",
+    "confidence": "high"
+  }
+]
