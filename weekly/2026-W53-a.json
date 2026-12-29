@@ -1,0 +1,42 @@
+[
+  {
+    "competitor": "hutchison-ports",
+    "country": "CN",
+    "category": "port_operations",
+    "event_date": "2026-12-23",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "Hutchison Ports Yantian passes 17 million TEU in 2026, first single terminal in Shenzhen to do so",
+    "summary": "Hutchison Ports Yantian (Shenzhen) announced annual throughput above 17 million TEU for 2026, up from 16m in 2025 and 15m in 2024 - its third consecutive year of adding 1m TEU. The year included 15 new services, a national single-call record of 28,684 TEU on the 24,000 TEU-class Hamburg Express, 17% growth in laden Hong Kong feeder/barge volumes, 10 new inland ports (40 in total) and rail-sea volumes of about 310,000 TEU. The first two berths of the RMB 10bn+ (c. USD 1.4bn) East Port Phase 1 expansion (three automated 200,000-tonne berths for vessels up to 32,000 TEU) have passed completion checks and received operating licences, with final inspection pending before opening. Confirms Hutchison's flagship South China gateway continues to outgrow the market while the group's wider portfolio sale remains pending.",
+    "location": "Yantian, Shenzhen",
+    "value_usd_m": null,
+    "capacity": "17m+ TEU handled in 2026; East Port Phase 1 adds 3 automated berths (c. 3m TEU/yr design)",
+    "partners": [],
+    "source_name": "Port Technology International",
+    "source_url": "https://www.porttechnology.org/news/ports-and-terminals/hutchison-ports-teus-2026/",
+    "source_date": "2026-12-23",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "apm-terminals",
+    "country": "ES",
+    "category": "port_operations",
+    "event_date": "2026-12-23",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "APM Terminals Barcelona takes delivery of two more ZPMC MalaccaMax STS cranes under EUR 156m upgrade",
+    "summary": "APM Terminals Barcelona received two additional ZPMC MalaccaMax ship-to-shore cranes (56m lift height, 66m outreach, 24-row capability), bringing deliveries under its modernisation programme to five after three Triple-E units arrived in March 2025. The programme, worth more than EUR 156m (c. USD 167m), includes the South Quay upgrade by FCC Construccion (quay reinforcement, deepening to 15m, new berthing/mooring/rail systems and onshore power), with the first section due Q1 2027 and completion in Q3 2028, after which the terminal can work two mega-ships simultaneously. Strengthens APM Terminals' Western Mediterranean gateway position in a port where Hutchison Ports BEST is the other main operator and DP World has no presence.",
+    "location": "Barcelona",
+    "value_usd_m": 167,
+    "capacity": "Two simultaneous mega-ship berths on completion (Q3 2028)",
+    "partners": [
+      "ZPMC",
+      "Port of Barcelona",
+      "FCC Construcción"
+    ],
+    "source_name": "WorldCargo News",
+    "source_url": "https://www.worldcargonews.com/cargo-handling-equipment/2026/12/apm-terminals-barcelona-adds-two-more-sts-cranes/",
+    "source_date": "2026-12-23",
+    "confidence": "medium"
+  }
+]
