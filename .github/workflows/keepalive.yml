@@ -1,8 +1,9 @@
-# Pings the database twice a week so the free Supabase project is never paused.
+# Pings the database daily so the free Supabase project is never paused (inactivity threshold = 7 days).
+# The project was paused on ~26 Dec 2026 despite Mon/Thu pings; daily pings leave more margin.
 name: Supabase keepalive
 on:
   schedule:
-    - cron: "17 6 * * 1,4"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 jobs:
   ping:
