@@ -1,0 +1,103 @@
+[
+  {
+    "competitor": "adani-ports",
+    "country": "XX",
+    "category": "port_operations",
+    "event_date": "2027-01-01",
+    "date_precision": "day",
+    "event_type": "operational_milestone",
+    "title": "APSEZ handles record 53 MMT cargo in December 2026, up 26% YoY; 9M FY27 volume reaches 434 MMT (+18%)",
+    "summary": "Adani Ports & SEZ reported December 2026 port cargo of 53 million tonnes, up 26% year-on-year (vs 41.9 MMT in Dec 2025), with dry bulk +31%, containers +25% and liquids +22%. Cumulative Apr–Dec FY27 throughput reached 434 MMT, up 18%, with containers +17%; logistics rail volumes were 66,705 TEU in December (+13%) but 497,695 TEU for the period (-6%). The sharp December acceleration, partly reflecting Hormuz-related trade re-routing and newly consolidated terminals (Karanja, NQXT), keeps APSEZ on track for its FY27 guidance and widens its lead over DP World's Indian network (Mundra vs Nhava Sheva/Cochin/Mundra competition).",
+    "location": "India-wide network plus international ports",
+    "value_usd_m": null,
+    "capacity": "53 MMT (Dec 2026); 434 MMT (Apr–Dec FY27)",
+    "partners": [],
+    "source_name": "CNBC-TV18 (via WellsTrack)",
+    "source_url": "https://wellstrack.com/news/article/194548/adani-ports-cargo-volume-rises-26-yoy-to-53-mmt-in-december-2026",
+    "source_date": "2027-01-01",
+    "confidence": "medium"
+  },
+  {
+    "competitor": "yilport",
+    "country": "SE",
+    "category": "port_operations",
+    "event_date": "2026-12-23",
+    "date_precision": "day",
+    "event_type": "other",
+    "title": "Yilport Gävle switches automated RTG fleet to Kaleris Navis automation and Konecranes CTMS",
+    "summary": "Yilport reconfigured the control software for the six Konecranes automated RTGs at its Gävle Container Terminal in Sweden, replacing the previous TEAMS-based setup with a combination of Kaleris Navis Automation & Optimization and Konecranes' Crane Task Management System. The change extends Yilport's group-wide Kaleris/Navis standardisation (following the 21% yard productivity gain reported at Gebze) to its Nordic flagship. A modest but relevant automation step as Yilport competes with DP World and APM Terminals for Baltic/Scandinavian gateway volumes; no contract value disclosed.",
+    "location": "Gävle",
+    "value_usd_m": null,
+    "capacity": "6 automated RTGs",
+    "partners": [
+      "Kaleris",
+      "Konecranes"
+    ],
+    "source_name": "WorldCargo News",
+    "source_url": "https://www.worldcargonews.com/news/2026/12/new-software-configuration-for-yilport-gavle-artgs/",
+    "source_date": "2026-12-23",
+    "confidence": "low"
+  },
+  {
+    "competitor": "svitzer",
+    "country": "IN",
+    "category": "marine_services",
+    "event_date": "2026-12-27",
+    "date_precision": "day",
+    "event_type": "investment",
+    "title": "Svitzer exercises options for four more TRAnsverse 3200 tugs at Swan Defence's Pipavav yard, doubling series to eight",
+    "summary": "Svitzer placed a follow-on order with India's Swan Defence and Heavy Industries (SDHI) for four additional Robert Allan/Svitzer-designed TRAnsverse 3200 harbour and escort tugs (32 m, 80 t bollard pull, IMO Tier III, FiFi1, Bureau Veritas class), bringing the series at SDHI's Pipavav shipyard in Gujarat to eight vessels less than five months after the initial August 2026 contract. SDHI's exchange filing (28 Dec) puts the follow-on contract in the INR 251-750 crore band (roughly USD 28-85m); deliveries under the new order start toward the end of 2028. Combined with Svitzer's Cochin Shipyard electric-tug programme and the Yuexin order, this deepens Svitzer's low-cost Indian/Chinese newbuild pipeline, sharpening its fleet-renewal cost advantage against P&O Maritime Logistics in Gulf and Indian Ocean towage tenders.",
+    "location": "Pipavav, Gujarat",
+    "value_usd_m": null,
+    "capacity": "4 x TRAnsverse 3200 tugs (80 t bollard pull)",
+    "partners": [
+      "Swan Defence and Heavy Industries (SDHI)",
+      "Robert Allan Ltd"
+    ],
+    "source_name": "The Maritime Executive",
+    "source_url": "https://maritime-executive.com/article/sdhi-secures-follow-on-order-from-svitzer-for-four-more-transverse-tugs",
+    "source_date": "2026-12-27",
+    "confidence": "high"
+  },
+  {
+    "competitor": "boluda",
+    "country": "AO",
+    "category": "marine_services",
+    "event_date": "2026-12-29",
+    "date_precision": "day",
+    "event_type": "acquisition",
+    "title": "Boluda Towage agrees to acquire majority stake in Epinosul, towage concessionaire at Port of Luanda, Angola",
+    "summary": "Boluda Towage signed an agreement to acquire a majority shareholding in EPINOSUL (Empresa de Pilotagem Norte/Sul e Servicos), which operates tugs and support vessels at Luanda under a long-term concession with Empresa Portuaria de Luanda and in 2025 assisted nearly 1,800 vessels and performed over 3,100 towage services. Price was not disclosed; closing is subject to approval by Angola's Competition Regulatory Authority (ARC), after which Boluda plans to add a new tug in 2027 to modernise the fleet. The deal extends Boluda's African footprint (already Egypt, Morocco, Mauritania, Senegal, Cote d'Ivoire, Togo, Cabo Verde, Mozambique, Madagascar, Mauritius, Reunion, Mayotte) into Angola's main gateway port, where DP World operates the Luanda multipurpose terminal - putting a DP World competitor in control of harbour towage at a DP World terminal port.",
+    "location": "Luanda",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "EPINOSUL",
+      "Empresa Portuaria de Luanda"
+    ],
+    "source_name": "Boluda Corporacion Maritima",
+    "source_url": "https://www.boluda.com.es/en/2026/12/angola-a-new-horizon-in-boluda-towages-international-journey/",
+    "source_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "competitor": "dhl",
+    "country": "TR",
+    "category": "logistics_supply_chain",
+    "event_date": "2026-12-28",
+    "date_precision": "day",
+    "event_type": "partnership_jv",
+    "title": "DHL Global Forwarding signs MoU with Envision Energy for wind-farm O&M logistics in Türkiye",
+    "summary": "DHL Global Forwarding (Türkiye & Levant) and Chinese wind-turbine maker Envision Energy announced a memorandum of understanding on 28 December 2026 to build an integrated operations-and-maintenance supply chain for Envision's wind farms in Türkiye. Scope covers local warehousing and inventory management of turbine components, spare parts and O&M tools, domestic port-to-warehouse-to-site transport, and customs/import-export coordination. No financial terms were disclosed. The deal deepens DHL's renewable-energy logistics vertical in a market where DP World also targets energy-project and contract-logistics work via its Türkiye (Yarimca) platform.",
+    "location": "Türkiye",
+    "value_usd_m": null,
+    "capacity": null,
+    "partners": [
+      "Envision Energy"
+    ],
+    "source_name": "PR Newswire (Envision Energy release)",
+    "source_url": "https://www.prnewswire.com/ae/news-releases/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye-302975196.html",
+    "source_date": "2026-12-28",
+    "confidence": "high"
+  }
+]
